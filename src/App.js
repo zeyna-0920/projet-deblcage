@@ -1,23 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import MovieExplorer from './MovieExplorer'; // Assurez-vous que le nom du fichier correspond
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      {/* Vous pouvez ajouter un Header global ici si nécessaire */}
+      <header style={{ backgroundColor: '#282c34', padding: '10px', color: 'white', textAlign: 'center' }}>
+        <h2>Atelier Débogage React</h2>
       </header>
+
+      <main>
+        {/* Appel du composant que nous avons corrigé */}
+        <MovieExplorer />
+      </main>
+
+      <footer style={{ textAlign: 'center', marginTop: '50px', color: '#888' }}>
+        <p>© 2026 - Exercice de contrôle Frontend</p>
+      </footer>
     </div>
   );
 }
